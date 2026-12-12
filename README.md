@@ -145,3 +145,4 @@ The game have a lot of game for waiting you for playing, choose any game, and st
         secretUnlocked = true;
         alert('🔓 警告！隱藏版關卡已解鎖！');
         document.body.style.backgroundColor = '#1e1e2f';
+
